@@ -1,0 +1,86 @@
+body{
+    background-color: #05070c;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: -apple-sysyem, system-ui, sans-serif;
+}
+
+.calc-card{
+    background: #0d131e;
+    border: 2px solid;
+    border-image: linear-gradient(135deg, #38bdf8, #a855f7) 1;
+    padding: 24px;
+    width: 320px;
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
+    text-align: center;
+}
+
+h2{
+    margin: 0 0 16px 0;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.inputs-group{
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+input, select{
+    background: #182235;
+    border: 1px solid #2e3e5a;
+    color: #fff;
+    padding: 10px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    outline: none;
+    text-align: center;
+}
+
+input{
+    flex: 1;
+    width: 100%;
+}
+
+select{
+    cursor: pointer;
+    width: 60px;
+}
+
+button{
+    width: 100%;
+    background: linear-gradient(90deg, #38bdf8, #2563eb);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    margin-bottom: 16px;
+}
+
+button:active{
+    opacity: 0.8;
+}
+
+.result-box{
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid #10b981;
+    color: #4ade80;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1.3rem;
+    font-weight: 800;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
